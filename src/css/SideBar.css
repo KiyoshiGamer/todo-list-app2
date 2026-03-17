@@ -1,0 +1,72 @@
+/* ======================
+   SIDEBAR CONTAINER
+   ====================== */
+
+.side {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+
+
+/* ======================
+   TASK MENU
+   ====================== */
+
+.task-list-menu {
+  margin-top: 2rem;
+}
+
+
+/* ======================
+   DIVIDER
+   ====================== */
+
+.line {
+  margin: 20px 0;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+
+/* ======================
+   CATEGORY LIST
+   ====================== */
+
+.category-list-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+/* ======================
+   ADD CATEGORY
+   ====================== */
+
+.add-category {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px;
+  margin-top: 20px;
+}
+
+
+/* ======================
+   BUTTON
+   ====================== */
+
+.add-button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+
+/* ======================
+   DARK MODE
+   ====================== */
+
+.add-category.dark {
+  color: #e4e4e7;
+}

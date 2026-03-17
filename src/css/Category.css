@@ -1,0 +1,50 @@
+.category-list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0.8rem 1rem;
+
+  transition: transform 0.2s ease;
+
+  cursor: pointer;
+}
+
+.category-list:hover {
+  background-color: #f0f0f0;
+}
+
+.category-list-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+
+/* Counter */
+
+.category-list-counter {
+  font-size: 0.85rem;
+}
+
+.task-list-number {
+  padding: 4px 8px;
+  border-radius: 20px;
+  background: rgba(0,0,0,0.08);
+}
+
+
+/* DARK MODE */
+
+.category-list.dark {
+  color: #e4e4e7;
+}
+
+.category-list.dark:hover {
+  background-color: #262626;
+}
+
+.category-list.dark.active {
+  background-color: #4e4d4d;
+  color: #ffffff;
+}

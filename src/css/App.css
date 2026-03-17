@@ -1,0 +1,58 @@
+/* =========================
+   MOBILE FIRST DESIGN
+   ========================= */
+
+.app {
+  display: flex;
+  flex-direction: column; /* Mobile layout: stacked */
+  min-height: 100vh;
+}
+
+/* Sidebar full width on mobile */
+.sidebar {
+  width: 100%;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+/* CHANGED: renamed from .content -> .main-content */
+.main-content {
+  flex: 1;
+  padding: 10px;
+}
+
+
+/* =========================
+   TABLET
+   ========================= */
+
+/* CHANGED: mid-width -> min-width */
+@media (min-width: 768px) {
+
+  .app {
+    flex-direction: row; /* Sidebar left, content right */
+  }
+
+  .sidebar {
+    width: 250px;
+    border-bottom: none;
+    border-right:1px solid rgba(0,0,0,0.2);
+  }
+
+}
+
+
+/* =========================
+   DESKTOP
+   ========================= */
+
+@media (min-width: 1024px) {
+
+  .sidebar {
+    width: 300px;
+  }
+
+  .main-content {
+    padding: 20px 40px;
+  }
+
+}

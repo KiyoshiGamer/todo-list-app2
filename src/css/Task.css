@@ -1,0 +1,52 @@
+/* TASK ITEM CONTAINER */
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 12px;
+  border-bottom: 1px solid rgba(0,0,0,0.2);
+}
+
+/* LEFT SIDE (CHECKBOX + TEXT) */
+.task-item-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* TEXT AREA */
+.task-item-description {
+  display: flex;
+  flex-direction: column;
+}
+
+/* DESCRIPTION */
+.task-description {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* CATEGORY */
+.task-category {
+  font-size: 12px;
+  opacity: 0.6;
+}
+
+/* RIGHT SIDE BUTTON */
+.task-item-btn {
+  display: flex;
+  align-items: center;
+}
+
+/* IMPORTANT BUTTON */
+.important-btn {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* BUTTON PRESS EFFECT */
+.important-btn:active {
+  transform: scale(0.9);
+}
